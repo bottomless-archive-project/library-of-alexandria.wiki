@@ -1,5 +1,5 @@
 1. [Home](https://github.com/bottomless-archive-project/library-of-alexandria/wiki)
 2. [Prerequisites](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Prerequisites)
 3. [System Requirements](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/System-Requirements)
-    1. [Collecting](asd)
-    2. [Indexing](asd)
+    1. [Collecting](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/System-Requirements#collecting)
+    2. [Indexing](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/System-Requirements#indexing)
