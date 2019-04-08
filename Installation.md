@@ -1,11 +1,8 @@
-
-## Installation
-
-Installing the applications and the prerequisite software is quite straightforward. At this time we provide a guide to the Windows based systems. Installing LoA on Linux systems are supported as well but requires more technical knowledge. An ideal deployment is running the apps in separate VMs or Docker containers but for the sake of simplicity we are not doing that in this guide. In the future we will create a more advanced guide.
+Installing the applications and the prerequisite software is quite straightforward. At this time we provide a guide to the Windows-based systems. Installing LoA on Linux systems are supported as well but requires more technical knowledge. An ideal deployment is running the apps in separate VMs or Docker containers but for the sake of simplicity, we are not doing that in this guide. In the future, we will create a more advanced guide.
 
 ### Installing Java
 
-First you need to download the Java 11 Runtime Environment. It's available [here](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html). After the download is complete you should run the installer and follow the directions it provides until the installation is complete.
+First, you need to download the Java 11 Runtime Environment. It's available [here](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html). After the download is complete you should run the installer and follow the directions it provides until the installation is complete.
 
 Once it's done, if you open a command line (write cmd to the Start menu's search bar) you will be able to use the java command. Try to write `java -version`. You should get something similar:
 
@@ -17,7 +14,7 @@ Java HotSpot(TM) 64-Bit Server VM 18.9 (build 11+28, mixed mode)
 
 ### Installing MySQL
 
-Download MySQL 8.15 from [here](https://dev.mysql.com/downloads/mysql/8.html). After the download is complete run the installer and follow the directions it provides. If it's possible install the MySQL Workbench tool as well because you will need it later for administrative tasks.
+Download MySQL 8.15 from [here](https://dev.mysql.com/downloads/mysql/8.html). After the download is complete run the installer and follow the directions it provides. If it's possible to install the MySQL Workbench tool as well because you will need it later for administrative tasks.
 
 ### Running the database application
 
@@ -37,7 +34,7 @@ For example:
 java -jar loa-database-application-1.0.0-milestone.1.jar --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
 ```
 
-Running the database application is necessary after every release to update the database schema. However, once it's finished running it will shut down and not needed to be run again until a new LoA update.
+Running the database application is necessary after every release to update the database schema. However, once it's finished running it will shut down and not need to be run again until a new LoA update.
 
 ### Running the crawler application
 
@@ -73,7 +70,7 @@ This will install the [Ingest attachment](https://www.elastic.co/guide/en/elasti
 
 You also need to do some slight adjustments to the default configuration.
 
-Go to the elasticsearch/config folder. Open the jvm.options file in the text editor and edit the following parameters to adjust the memory. We suggest to set at least 12 GB of memory for Elasticsearch. Even if you don't have a lot of files.
+Go to the elasticsearch/config folder. Open the jvm.options file in the text editor and edit the following parameters to adjust the memory. We suggest setting at least 12 GB of memory for Elasticsearch. Even if you don't have a lot of files.
 
 ```
 -Xms1g
