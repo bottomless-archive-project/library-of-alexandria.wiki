@@ -3,3 +3,44 @@ It's important to mention the hardware requirements of collecting and handling d
 Collecting and indexing have quite different requirements as well.
 
 The requirements mentioned here could be built from used commodity hardware if necessary.
+
+
+### Collecting
+
+Collecting is easier and cheaper than indexing the documents but doesn't provide any search capability.
+
+Memory requirements for collecting varies on your failure rate. If you have a lots of URLs that fail to download then storing those failures in the SQL database will require quite a lot of RAM. However if you have small failure rate then storing even 5-10 million of rows in SQL could be done from 8-10 GB of ram.
+
+#### Collecting small amounts (1 - 5 million)
+
+* **CPU**: [Intel Pentium G4400](https://ark.intel.com/content/www/us/en/ark/products/88179/intel-pentium-processor-g4400-3m-cache-3-30-ghz.html) or similar
+* **Memory**: 16-24 GB DDR3/DDR4 (depending on download failure rate)
+* **Disc space**: ~20 TB
+
+#### Collecting medium amounts (5 - 25 million)
+
+WIP...
+
+#### Collecting massive amounts (25-100+ million)
+
+WIP...
+
+### Indexing
+
+Indexing is much more CPU and memory intensive than collecting but requires a lot less disk space. Indexing should either be run on a different machine than collecting or the memory and disc requirements should be added together.
+
+You can do the indexing on any machine that have the sufficient memory requirements, but without a proper CPU your indexing speed could be very slow.
+
+#### Indexing small amounts (1 - 5 million)
+
+* **CPU**: [Intel Core i5-7700](https://ark.intel.com/content/www/us/en/ark/products/97128/intel-core-i7-7700-processor-8m-cache-up-to-4-20-ghz.html) or similar
+* **Memory**: 24 GB
+* **Disc space**: 250 GB
+
+#### Indexing medium amounts (5 - 25 million)
+
+WIP...
+
+#### Indexing massive amounts (25-100+ million)
+
+WIP...
