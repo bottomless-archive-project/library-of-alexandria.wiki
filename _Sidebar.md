@@ -7,7 +7,7 @@
     1. [Installing Java](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#installing-java)
     2. [Installing MySQL](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#installing-mysql)
     3. [Running the database application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#running-the-database-application)
-    4. [Running the crawler application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#running-the-crawler-application)
+    4. [Running the downloader application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#running-the-downloader-application)
     5. [Installing Elasticsearch](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#installing-elasticsearch)
     6. [Initializing the Elasticsearch index](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#initializing-the-elasticsearch-index)
 5. [Applications](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications)
