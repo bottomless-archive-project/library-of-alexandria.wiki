@@ -31,7 +31,7 @@ In the place of the ... you should write the various parameters. For the availab
 For example:
 
 ```
-java -jar loa-database-application-1.0.0-milestone.1.jar --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
+java -jar loa-database-application-1.0.0-{release-number}.jar --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
 ```
 
 Running the database application is necessary after every release to update the database schema. However, once it's finished running it will shut down and not need to be run again until a new LoA update.
@@ -51,7 +51,7 @@ In the place of the ... you should write the various parameters. For the availab
 For example:
 
 ```
-java -jar loa-downloader-application-1.0.0-milestone.1.jar --loa.source.name=test --loa.source.file.location=C:\loa\source.txt --loa.vault.location.file.path=C:\loa\vault\ --loa.stage.location=C:\loa\stage\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
+java -jar loa-downloader-application-1.0.0-{release-number}.jar --loa.source.name=test --loa.source.file.location=C:\loa\source.txt --loa.vault.location.file.path=C:\loa\vault\ --loa.stage.location=C:\loa\stage\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
 ```
 
 ### Installing Elasticsearch
