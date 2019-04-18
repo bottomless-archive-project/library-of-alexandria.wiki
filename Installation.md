@@ -92,9 +92,13 @@ For example:
 path.data: C:\loa\indexer\data
 ```
 
+After this is done you are ready to run Elasticsearch by going into the elasticsearch/bin folder and writing `elasticsearch` to the console.
+
 ### Initializing the Elasticsearch index
 
-To initialize the document mapping in Elasticsearch you need to run an initialization command available in the database migrator application.
+Without proper initialization, Elasticsearch is not able to index documents.
+
+To initialize the document mapping you need to run an initialization command available in the database migrator application.
 
 ```
 java -jar loa-database-application-{release-number}.jar --initialize-indexer ...
@@ -108,4 +112,4 @@ For example:
 java -jar loa-database-application-{release-number}.jar --initialize-indexer --loa.indexer.database.host=127.0.0.1 --loa.indexer.database.port=9200
 ```
 
-After this is done you are ready to run Elasticsearch by going into the elasticsearch/bin folder and writing `elasticsearch` to the console.
+After the script finished running, Elasticsearch is ready for indexing.
