@@ -98,7 +98,7 @@ After this is done you are ready to run Elasticsearch by going into the elastics
 
 Without proper initialization, Elasticsearch is not able to index documents.
 
-To initialize the document mapping you need to run an initialization command available in the database migrator application.
+To initialize the document mapping you need to run an initialization command available in the database application.
 
 ```
 java -jar loa-database-application-{release-number}.jar --initialize-indexer ...
