@@ -92,7 +92,7 @@ For example:
 path.data: C:\loa\indexer\data
 ```
 
-### Running the Elasticsearch initialization script
+### Initializing the Elasticsearch index
 
 To initialize the document mapping in Elasticsearch you need to run an initialization command available in the database migrator application.
 
