@@ -92,6 +92,20 @@ For example:
 path.data: C:\loa\indexer\data
 ```
 
-**WIP: Add the default setup on the attachment endpoints. Probably this should be added to the migrator app!**
+### Running the Elasticsearch initialization script
+
+To initialize the document mapping in Elasticsearch you need to run an initialization command available in the database migrator application.
+
+```
+java -jar loa-database-application-{release-number}.jar --initialize-indexer ...
+```
+
+You need to provide the Elasticsearch connection parameters as well.
+
+For example:
+
+```
+java -jar loa-database-application-{release-number}.jar --initialize-indexer --loa.indexer.database.host=127.0.0.1 --loa.indexer.database.port=9200
+```
 
 After this is done you are ready to run Elasticsearch by going into the elasticsearch/bin folder and writing `elasticsearch` to the console.
