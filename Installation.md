@@ -36,9 +36,9 @@ java -jar loa-database-application-1.0.0-{release-number}.jar --spring.datasourc
 
 Running the database application is necessary after every release to update the database schema. However, once it's finished running it will shut down and not need to be run again until a new LoA update.
 
-### Running the crawler application
+### Running the downloader application
 
-You can download the crawler application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
+You can download the downloader application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
 
 After the download is complete run the application via the following command:
 
