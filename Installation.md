@@ -113,3 +113,21 @@ java -jar loa-database-application-{release-number}.jar --initialize-indexer --l
 ```
 
 After the script finished running, Elasticsearch is ready for indexing.
+
+### Running the indexer application
+
+You can download the indexer application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
+
+After the download is complete run the application via the following command:
+
+```
+java -jar loa-downloader-indexer-{release-number}.jar ...
+```
+
+In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the indexer application.
+
+For example:
+
+```
+java -jar loa-downloader-application-1.0.0-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root --loa.indexer.database.host=127.0.0.1 --loa.indexer.database.port=9200
+```
