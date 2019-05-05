@@ -63,7 +63,7 @@ You can download Elasticsearch 7.0.0 [here](https://www.elastic.co/downloads/pas
 After the download complete unzip it. Open a command line client in the elasticsearch folder and run the following command:
 
 ```
-bin/elasticsearch-plugin install ingest-attachment
+.\bin\elasticsearch-plugin install ingest-attachment
 ```
 
 This will install the [Ingest attachment](https://www.elastic.co/guide/en/elasticsearch/plugins/current/ingest-attachment.html) plugin.
