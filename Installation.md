@@ -92,7 +92,7 @@ For example:
 path.data: C:\loa\indexer\data
 ```
 
-After this is done you are ready to run Elasticsearch by going into the elasticsearch/bin folder and writing `elasticsearch` to the console.
+After this is done you are ready to run Elasticsearch by going into the elasticsearch folder and writing `.\bin\elasticsearch` to the console.
 
 ### Initializing the Elasticsearch index
 
