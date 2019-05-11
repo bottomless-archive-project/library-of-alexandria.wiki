@@ -12,29 +12,9 @@ Java(TM) SE Runtime Environment 18.9 (build 11+28)
 Java HotSpot(TM) 64-Bit Server VM 18.9 (build 11+28, mixed mode)
 ```
 
-### Installing MySQL
+### Installing MongoDB
 
-Download MySQL 8.15 from [here](https://dev.mysql.com/downloads/mysql/8.html). After the download is complete run the installer and follow the directions it provides. If it's possible to install the MySQL Workbench tool as well because you will need it later for administrative tasks.
-
-### Running the database application
-
-You can download the database application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
-
-After the download is complete run the application via the following command:
-
-```
-java -jar loa-database-application-{release-number}.jar ...
-```
-
-In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the downloader application.
-
-For example:
-
-```
-java -jar loa-database-application-1.0.0-{release-number}.jar --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
-```
-
-Running the database application is necessary after every release to update the database schema. However, once it's finished running it will shut down and not need to be run again until a new LoA update.
+Download MongoDB 4.0 from [here](https://www.mongodb.com/download-center/community). After the download is complete run the installer and follow the directions it provides. If it's possible to install the MongoDB Compass tool as well because you will need it later for administrative tasks.
 
 ### Running the downloader application
 
