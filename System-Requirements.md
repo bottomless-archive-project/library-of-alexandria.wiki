@@ -1,27 +1,26 @@
 It's important to mention the hardware requirements of collecting and handling documents. If you only want to gather a few million documents then that could be done on a home PC. However, if you want to collect & store a massive amount then purpose-built hardware is necessary. This hardware is not necessarily expensive. Also if you want to collect 24/7 then having a machine that doesn't consume a lot of wattages is recommended where electricity prices are high.
 
-Collecting and indexing have quite different requirements as well.
+Collecting and indexing have quite different requirements as well so we split the hardware requirements section into two separate chapters.
 
-The requirements mentioned here could be built from used commodity hardware if necessary.
-
+The requirements mentioned here could be built from used/commodity hardware if necessary.
 
 ### Collecting
 
 Collecting is easier and cheaper than indexing the documents but doesn't provide any search capability.
 
-Memory requirements for collecting varies on your failure rate. If you have a lots of URLs that fail to download then storing those failures in the SQL database will require quite a lot of RAM. However if you have small failure rate then storing even 5-10 million of rows in SQL could be done from 8-10 GB of ram.
+Memory requirements for collecting vary on your failure rate. If you have lots of URLs that fail to download then storing those failures in the database will require quite a lot of RAM. However, if you have a small failure rate then storing even 5-10 millions of rows could be done with just 2-6 GB RAM.
 
-#### Collecting small amounts (1 - 5 million)
+#### Collecting small amounts (1 - 10 million)
 
 * **CPU**: [Intel Pentium G4400](https://ark.intel.com/content/www/us/en/ark/products/88179/intel-pentium-processor-g4400-3m-cache-3-30-ghz.html) or similar
 * **Memory**: 16-24 GB DDR3/DDR4 (depending on download failure rate)
 * **Disc space**: ~20 TB
 
-#### Collecting medium amounts (5 - 25 million)
+#### Collecting medium amounts (10 - 50 million)
 
 WIP...
 
-#### Collecting massive amounts (25-100+ million)
+#### Collecting massive amounts (50-250+ million)
 
 WIP...
 
