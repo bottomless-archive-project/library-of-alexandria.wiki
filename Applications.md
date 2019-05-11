@@ -32,10 +32,10 @@ This application is responsible for downloading the document files.
 | **loa.vault.location.smb.domain**        | WIP           |
 | **loa.stage.location**                   | WIP           |
 | **loa.checksum.type**                    | WIP           |
-| **spring.datasource.driver-class-name**  | WIP           |
-| **spring.datasource.url**                | WIP           |
-| **spring.datasource.username**           | WIP           |
-| **spring.datasource.password**           | WIP           |
+| **loa.database.host**                    | WIP           |
+| **loa.database.port**                    | WIP           |
+| **loa.database.username**                | WIP           |
+| **loa.database.password**                | WIP           |
 
 #### Profiles
 
