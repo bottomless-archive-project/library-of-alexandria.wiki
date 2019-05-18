@@ -22,8 +22,8 @@ This application is responsible for downloading the document files.
 | **loa.source.commoncrawl.warc-id**       | Used only when `loa.source.type` is set to `commoncrawl`. Every month's Common Crawl crawling sentence is built from multiple [WARC](https://en.wikipedia.org/wiki/Web_ARChive) files (mostly around 64000). This is the id of the WARC file that the parsing should start from. When you first start crawling a month's crawl sequence this should be 1. When the downloader opens a new WARC file it will print it's id to the console. If you need to stop the crawler and want to re-start it from where it stopped then write down the last crawled WARC id and set this parameter to it. |
 | **loa.source.file.location**             | Used only when `loa.source.type` is set to `file`. The location of the source file on the disk. It's not a problem if it contains non-pdf files. |
 | **loa.source.file.encoding**             | Used only when `loa.source.type` is set to `file`. It can be set to `none` or gzip. If it's set to `none` then the file will be read as a non-compressed file. If it's set to `gzip` then it will be red as a gzipped file, being unzipped on the fly. *(Default value: none)* |
-| **loa.stage.location**                   | WIP           |
-| **loa.checksum.type**                    | WIP           |
+| **loa.stage.location**                   | The location where the document files are first downloaded. After some validation and occasionally modification (compression etc) it is moved to the vault. |
+| **loa.checksum.type**                    | The type of the hashing algorithm used to create the document's [checksum](https://en.wikipedia.org/wiki/Checksum). At the moment only `SHA-256` is available for this purpose. *(Default value: sha-256)* |
 | **loa.database.host**                    | WIP           |
 | **loa.database.port**                    | WIP           |
 | **loa.database.username**                | WIP           |
