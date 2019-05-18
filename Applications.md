@@ -35,7 +35,7 @@ WIP
 
 ### Vault Application
 
-WIP
+Responsible for storing documents on the filesystem and making them available via a web endpoint.
 
 #### Parameters
 
