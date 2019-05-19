@@ -24,10 +24,10 @@ This application is responsible for downloading the document files.
 | **loa.source.file.encoding**             | Used only when `loa.source.type` is set to `file`. It can be set to `none` or gzip. If it's set to `none` then the file will be read as a non-compressed file. If it's set to `gzip` then it will be red as a gzipped file, being unzipped on the fly. *(Default value: none)* |
 | **loa.stage.location**                   | The location where the document files are first downloaded. After some validation and occasionally modification (compression etc) it is moved to the vault. |
 | **loa.checksum.type**                    | The type of the hashing algorithm used to create the document's [checksum](https://en.wikipedia.org/wiki/Checksum). At the moment only `SHA-256` is available for this purpose. *(Default value: sha-256)* |
-| **loa.database.host**                    | The host location of the database server. *(Default value: localhost)* |
-| **loa.database.port**                    | The port open for the database server. *(Default value: 27017)* |
-| **loa.database.username**                | WIP           |
-| **loa.database.password**                | WIP           |
+| **loa.database.host**                    | The host location of the MongoDB database server. *(Default value: localhost)* |
+| **loa.database.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
+| **loa.database.username**                | The username to access the database named `loa` on the MongoDB database server. |
+| **loa.database.password**                | The password to access the database named `loa` on the MongoDB database server. |
 
 #### Profiles
 
