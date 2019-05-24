@@ -40,10 +40,6 @@ This application is responsible for downloading the document files.
 | **loa.database.username**                | The username to access the database named `loa` on the MongoDB database server. |
 | **loa.database.password**                | The password to access the database named `loa` on the MongoDB database server. |
 
-#### Profiles
-
-WIP
-
 ### Vault Application
 
 Responsible for storing documents on the filesystem and making them available via a web endpoint.
