@@ -13,6 +13,8 @@ This application's goal is to provide basic database administrator tasks (query 
 | **loa.database.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
 | **loa.database.username**                | The username to access the database named `loa` on the MongoDB database server. |
 | **loa.database.password**                | The password to access the database named `loa` on the MongoDB database server. |
+| **loa.indexer.database.host**            | The host of the indexer application. |
+| **loa.indexer.database.port**            | The port of the indexer application. |
 
 ### Downloader Application
 
