@@ -87,3 +87,8 @@ WIP
 | **loa.database.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
 | **loa.database.username**                | The username to access the database named `loa` on the MongoDB database server. |
 | **loa.database.password**                | The password to access the database named `loa` on the MongoDB database server. |
+| **loa.vault.client.host**                | WIP |
+| **loa.vault.client.port**                | WIP |
+| **loa.indexer.database.host**            | WIP |
+| **loa.indexer.database.port**            | WIP |
+| **loa.indexer.sleep-time**               | WIP |
