@@ -12,6 +12,6 @@
     6. [Initializing the Elasticsearch index](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#initializing-the-elasticsearch-index)
     7. [Running the indexer application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#running-the-indexer-application)
 5. [Applications](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications)
-    1. [Database Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#database-application)
+    1. [Administrator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#administrator-application)
     2. [Downloader Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#downloader-application)
 6. [Domain language](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Domain-language)
