@@ -20,7 +20,7 @@ Memory requirements for collecting vary on your failure rate. If you have lots o
 
 WIP...
 
-#### Collecting massive amounts (100-250+ million)
+#### Collecting massive amounts (100-500+ million)
 
 WIP...
 
