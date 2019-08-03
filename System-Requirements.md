@@ -20,7 +20,7 @@ Memory requirements for collecting vary on your failure rate. If you have lots o
 
 WIP...
 
-#### Collecting massive amounts (100-500+ million)
+#### Collecting massive amounts (100 - 500+ million)
 
 WIP...
 
@@ -30,16 +30,16 @@ Indexing is much more CPU and memory intensive than collecting but requires a lo
 
 You can do the indexing on any machine that has sufficient memory requirements, but without a proper CPU, your indexing speed could be very slow.
 
-#### Indexing small amounts (1 - 5 million)
+#### Indexing small amounts (1 - 25 million)
 
 * **CPU**: [Intel Core i5-7700](https://ark.intel.com/content/www/us/en/ark/products/97128/intel-core-i7-7700-processor-8m-cache-up-to-4-20-ghz.html) or similar
 * **Memory**: 24 GB
 * **Disc space**: 250 GB
 
-#### Indexing medium amounts (5 - 25 million)
+#### Indexing medium amounts (25 - 100 million)
 
 WIP...
 
-#### Indexing massive amounts (25-100+ million)
+#### Indexing massive amounts (100 - 500+ million)
 
 WIP...
