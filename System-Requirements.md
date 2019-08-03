@@ -10,17 +10,17 @@ Collecting is easier and cheaper than indexing the documents but doesn't provide
 
 Memory requirements for collecting vary on your failure rate. If you have lots of URLs that fail to download then storing those failures in the database will require quite a lot of RAM. However, if you have a small failure rate then storing even 5-10 millions of rows could be done with just 2-6 GB RAM.
 
-#### Collecting small amounts (1 - 10 million)
+#### Collecting small amounts (1 - 25 million)
 
 * **CPU**: [Intel Pentium G4400](https://ark.intel.com/content/www/us/en/ark/products/88179/intel-pentium-processor-g4400-3m-cache-3-30-ghz.html) or similar
 * **Memory**: 16-24 GB DDR3/DDR4 (depending on download failure rate)
 * **Disc space**: ~20 TB
 
-#### Collecting medium amounts (10 - 50 million)
+#### Collecting medium amounts (25 - 100 million)
 
 WIP...
 
-#### Collecting massive amounts (50-250+ million)
+#### Collecting massive amounts (100-250+ million)
 
 WIP...
 
