@@ -3,7 +3,7 @@
 - Release RC3.
 - WIP
 
-### Next week
+#### Next week
 
 - WIP
 
@@ -12,7 +12,7 @@
 - Finishing touches on the command that remove unopenable PDF documents.
 - Initial work is being done on the PDF page count parsing.
 
-### Next week
+#### Next week
 
 - Release RC3 probably without the page count parsing.
 - Update to Elasticsearch 7.4.
