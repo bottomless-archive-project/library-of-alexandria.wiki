@@ -1,4 +1,5 @@
 1. [Home](https://github.com/bottomless-archive-project/library-of-alexandria/wiki)
+2. [Latest status](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Latest-status)
 2. [Prerequisites](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Prerequisites)
 3. [System Requirements](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/System-Requirements)
     1. [Collecting](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/System-Requirements#collecting)
