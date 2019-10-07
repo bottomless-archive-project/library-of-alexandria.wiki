@@ -1,4 +1,4 @@
-We tried to keep the prerequisites of the project on the minimum because one of the goals of the project is to make it easy to start archiving even with limited technical knowledge.
+Special emphasis was placed on to keep the prerequisites of the project on the minimum.  This is because one of the goals of the project is to make it easy to start archiving even with limited technical knowledge.
 
 List of the required software to start archiving:
 - [Java 11](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html)
