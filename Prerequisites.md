@@ -2,7 +2,7 @@ Special emphasis was placed on to keep the prerequisites of the project to the m
 
 List of the required software to start archiving:
 - [Java 13](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
-- [MongoDB 4.0](https://www.mongodb.com/mongodb-4.0)
+- [MongoDB 4.2](https://www.mongodb.com/download-center/community)
 
 List of the required software to be able to search the archived documents:
-- [Elasticsearch 7.3.1](https://www.elastic.co/downloads/past-releases/elasticsearch-7-3-1)
+- [Elasticsearch 7.4.0](https://www.elastic.co/downloads/past-releases/elasticsearch-7-4-0)
