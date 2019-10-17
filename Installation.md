@@ -14,7 +14,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 13+33, mixed mode, sharing)
 
 ### Installing MongoDB
 
-Download MongoDB 4.0 from [here](https://www.mongodb.com/download-center/community). After the download is complete run the installer and follow the directions it provides. If it's possible to install the MongoDB Compass tool as well because you will need it later for administrative tasks.
+Download MongoDB 4.2 from [here](https://www.mongodb.com/download-center/community). After the download is complete run the installer and follow the directions it provides. If it's possible to install the MongoDB Compass tool as well because you will need it later for administrative tasks.
 
 ### Running the downloader application
 
@@ -38,9 +38,9 @@ java -jar loa-downloader-application-1.0.0-{release-number}.jar --loa.source.nam
 
 Elasticsearch is only necessary for indexing! If you only want to collect the PDF documents then it's unnecessary for you!
 
-You can download Elasticsearch 7.3.1 [here](https://www.elastic.co/downloads/past-releases/elasticsearch-7-3-1).
+You can download Elasticsearch 7.4.0 [here](https://www.elastic.co/downloads/past-releases/elasticsearch-7-4-0).
 
-After the download complete unzip it. Open a command line client in the elasticsearch folder and run the following command:
+After the download complete unzip it. Open a command-line client in the elasticsearch folder and run the following command:
 
 ```
 .\bin\elasticsearch-plugin install ingest-attachment
