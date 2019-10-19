@@ -14,7 +14,7 @@ Memory requirements for collecting vary on your failure rate. If you have lots o
 
 * **CPU**: [Intel Pentium G4400](https://ark.intel.com/content/www/us/en/ark/products/88179/intel-pentium-processor-g4400-3m-cache-3-30-ghz.html) or similar
 * **Memory**: 16-24 GB DDR3/DDR4 (depending on download failure rate)
-* **Disc space**: ~20 TB
+* **Disc space**: ~20-30 TB
 
 #### Collecting medium amounts (25 - 100 million)
 
