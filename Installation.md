@@ -14,7 +14,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 13+33, mixed mode, sharing)
 
 ### Installing MongoDB
 
-Download MongoDB 4.2 from [here](https://www.mongodb.com/download-center/community). After the download is complete run the installer and follow the directions it provides. If it's possible to install the MongoDB Compass tool as well because you will need it later for administrative tasks.
+Download MongoDB 4.2 from [here](https://www.mongodb.com/download-center/community). After the download is complete run the installer and follow the directions it provides. If it's possible, install the MongoDB Compass tool as well because you will need it later for administrative tasks.
 
 ### Running the vault application
 
