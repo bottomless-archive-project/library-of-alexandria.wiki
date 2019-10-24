@@ -33,7 +33,7 @@ You can do the indexing on any machine that has sufficient memory requirements, 
 #### Indexing small amounts (1 - 25 million)
 
 * **CPU**: [Intel Core i5-7700](https://ark.intel.com/content/www/us/en/ark/products/97128/intel-core-i7-7700-processor-8m-cache-up-to-4-20-ghz.html) or similar
-* **Memory**: 24-256 GB
+* **Memory**: 24-64 GB
 * **Disc space**: 24-512 GB
 
 #### Indexing medium amounts (25 - 100 million)
