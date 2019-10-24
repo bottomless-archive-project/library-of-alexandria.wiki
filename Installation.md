@@ -96,7 +96,7 @@ After this is done you are ready to run Elasticsearch by going into the elastics
 
 Without proper initialization, Elasticsearch is not able to index documents.
 
-To initialize the document mapping you need to run an initialization command available in the database application.
+To initialize the document mapping you need to run an initialization command available in the [Administrator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#administrator-application).
 
 ```
 java -jar loa-database-application-{release-number}.jar --initialize-indexer ...
