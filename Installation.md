@@ -34,7 +34,7 @@ For example:
 java -jar loa-vault-application-1.0.0-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.data.mongodb.host=127.0.0.1 --spring.data.mongodb.port=27017
 ```
 
-### Running the downloader application
+### Running the Downloader Application
 
 You can download the downloader application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
 
@@ -44,7 +44,7 @@ After the download is complete run the application via the following command:
 java -jar loa-downloader-application-{release-number}.jar ...
 ```
 
-In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the downloader application.
+In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the [Downloader Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#downloader-application).
 
 For example:
 
@@ -112,7 +112,7 @@ java -jar loa-database-application-{release-number}.jar --initialize-indexer --l
 
 After the script finished running, Elasticsearch is ready for indexing.
 
-### Running the indexer application
+### Running the Indexer Application
 
 You can download the indexer application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
 
@@ -122,7 +122,7 @@ After the download is complete run the application via the following command:
 java -jar loa-downloader-indexer-{release-number}.jar ...
 ```
 
-In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the indexer application.
+In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the [Indexer Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#indexer-application).
 
 For example:
 
