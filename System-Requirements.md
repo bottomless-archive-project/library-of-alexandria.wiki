@@ -28,7 +28,7 @@ WIP...
 
 Indexing is much more CPU and memory intensive than collecting but requires a lot less disk space. Indexing should either be run on a different machine than collecting or the memory and disc requirements should be added together.
 
-You can do the indexing on any machine that has sufficient memory requirements, but without a proper CPU, your indexing speed could be very slow.
+You can do the indexing on any machine that has sufficient memory requirements, but without a proper CPU, your indexing speed could be slow.
 
 #### Indexing small amounts (1 - 25 million)
 
