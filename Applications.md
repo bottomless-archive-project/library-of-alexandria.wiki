@@ -35,10 +35,10 @@ This application is responsible for downloading the document files.
 | **loa.source.file.encoding**             | Used only when `loa.source.type` is set to `file`. It can be set to `none` or gzip. If it's set to `none` then the file will be read as a non-compressed file. If it's set to `gzip` then it will be red as a gzipped file, being unzipped on the fly. *(Default value: none)* |
 | **loa.stage.location**                   | The location where the document files are first downloaded. After some validation and occasionally modification (compression etc) it is moved to the vault. |
 | **loa.checksum.type**                    | The type of the hashing algorithm used to create the document's [checksum](https://en.wikipedia.org/wiki/Checksum). At the moment only `SHA-256` is available for this purpose. *(Default value: sha-256)* |
-| **loa.database.host**                    | The host location of the MongoDB database server. *(Default value: localhost)* |
-| **loa.database.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
-| **loa.database.username**                | The username to access the database named `loa` on the MongoDB database server. |
-| **loa.database.password**                | The password to access the database named `loa` on the MongoDB database server. |
+| **spring.data.mongodb.host**             | The host location of the MongoDB database server. *(Default value: localhost)* |
+| **spring.data.mongodb.port**             | The port open for the MongoDB database server. *(Default value: 27017)* |
+| **spring.data.mongodb.username**                | The username to access the database named `loa` on the MongoDB database server. |
+| **spring.data.mongodb.password**                | The password to access the database named `loa` on the MongoDB database server. |
 
 ### Vault Application
 
@@ -50,16 +50,10 @@ Responsible for storing documents on the filesystem and making them available vi
 | ---------------------------------------- |:------------- |
 | **loa.vault.location.type**              | Describes the type of the vault's location. Could be either `file` or `smb`. When it's set to `file` then the vault will be located on the local filesystem. When it's set to `smb` then it will be located somewhere on the network. For more information check [here](https://en.wikipedia.org/wiki/Server_Message_Block). *(Default value: file)* |
 | **loa.vault.location.file.path**         | Used only when `loa.vault.location.type` is set to `file`. Path to the location of the vault on the filesystem. |
-| **loa.vault.location.smb.host**          | Used only when `loa.vault.location.type` is set to `smb`. The location of the SMB server. |
-| **loa.vault.location.smb.share-name**    | WIP           |
-| **loa.vault.location.smb.share-path**    | WIP           |
-| **loa.vault.location.smb.username**      | WIP           |
-| **loa.vault.location.smb.password**      | WIP           |
-| **loa.vault.location.smb.domain**        | WIP           |
-| **loa.database.host**                    | The host location of the MongoDB database server. *(Default value: localhost)* |
-| **loa.database.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
-| **loa.database.username**                | The username to access the database named `loa` on the MongoDB database server. |
-| **loa.database.password**                | The password to access the database named `loa` on the MongoDB database server. |
+| **spring.data.mongodb.host**                    | The host location of the MongoDB database server. *(Default value: localhost)* |
+| **spring.data.mongodb.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
+| **spring.data.mongodb.username**                | The username to access the database named `loa` on the MongoDB database server. |
+| **spring.data.mongodb.password**                | The password to access the database named `loa` on the MongoDB database server. |
 | **loa.compression.algorithm**            | This property describes what compression algorithm should be used while saving documents to the vault. The available values are `lzma`, `gzip`, `none`. [LZMA](https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Markov_chain_algorithm) have the best compression ratios while being quite CPU resource intensive, [GZIP](https://en.wikipedia.org/wiki/Gzip) is better than no compression but a little bit worse than LZMA while having minimal CPU footprint while `none` is saving the documents without compression. *(Default value: none)* |
 
 ### Indexer Application
@@ -70,10 +64,10 @@ WIP
 
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
-| **loa.database.host**                    | The host location of the MongoDB database server. *(Default value: localhost)* |
-| **loa.database.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
-| **loa.database.username**                | The username to access the database named `loa` on the MongoDB database server. |
-| **loa.database.password**                | The password to access the database named `loa` on the MongoDB database server. |
+| **spring.data.mongodb.host**                    | The host location of the MongoDB database server. *(Default value: localhost)* |
+| **spring.data.mongodb.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
+| **spring.data.mongodb.username**                | The username to access the database named `loa` on the MongoDB database server. |
+| **spring.data.mongodb.password**                | The password to access the database named `loa` on the MongoDB database server. |
 | **loa.vault.client.host**                | WIP |
 | **loa.vault.client.port**                | WIP |
 | **loa.indexer.database.host**            | WIP |
@@ -88,10 +82,10 @@ WIP
 
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
-| **loa.database.host**                    | The host location of the MongoDB database server. *(Default value: localhost)* |
-| **loa.database.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
-| **loa.database.username**                | The username to access the database named `loa` on the MongoDB database server. |
-| **loa.database.password**                | The password to access the database named `loa` on the MongoDB database server. |
+| **spring.data.mongodb.host**                    | The host location of the MongoDB database server. *(Default value: localhost)* |
+| **spring.data.mongodb.port**                    | The port open for the MongoDB database server. *(Default value: 27017)* |
+| **spring.data.mongodb.username**                | The username to access the database named `loa` on the MongoDB database server. |
+| **spring.data.mongodb.password**                | The password to access the database named `loa` on the MongoDB database server. |
 | **loa.vault.client.host**                | WIP |
 | **loa.vault.client.port**                | WIP |
 | **loa.indexer.database.host**            | WIP |
