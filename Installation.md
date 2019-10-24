@@ -16,6 +16,24 @@ Java HotSpot(TM) 64-Bit Server VM (build 13+33, mixed mode, sharing)
 
 Download MongoDB 4.2 from [here](https://www.mongodb.com/download-center/community). After the download is complete run the installer and follow the directions it provides. If it's possible to install the MongoDB Compass tool as well because you will need it later for administrative tasks.
 
+### Running the vault application
+
+You can download the vault application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
+
+After the download is complete run the application via the following command:
+
+```
+java -jar loa-vault-application-{release-number}.jar ...
+```
+
+In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the vault application.
+
+For example:
+
+```
+java -jar loa-vault-application-1.0.0-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
+```
+
 ### Running the downloader application
 
 You can download the downloader application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
