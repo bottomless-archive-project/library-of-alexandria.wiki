@@ -15,4 +15,5 @@
     1. [Administrator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#administrator-application)
     2. [Vault Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#vault-application)
     3. [Downloader Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#downloader-application)
+    4. [Indexer Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#indexer-application)
 6. [Domain language](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Domain-language)
