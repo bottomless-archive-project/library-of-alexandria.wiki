@@ -31,7 +31,7 @@ In the place of the ... you should write the various parameters. For the availab
 For example:
 
 ```
-java -jar loa-vault-application-1.0.0-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
+java -jar loa-vault-application-1.0.0-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.data.mongodb.host=127.0.0.1 --spring.data.mongodb.port=27017
 ```
 
 ### Running the downloader application
@@ -49,7 +49,7 @@ In the place of the ... you should write the various parameters. For the availab
 For example:
 
 ```
-java -jar loa-downloader-application-1.0.0-{release-number}.jar --loa.source.name=test --loa.source.file.location=C:\loa\source.txt --loa.vault.location.file.path=C:\loa\vault\ --loa.stage.location=C:\loa\stage\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root
+java -jar loa-downloader-application-1.0.0-{release-number}.jar --loa.source.name=test --loa.source.file.location=C:\loa\source.txt --loa.stage.location=C:\loa\stage\ --spring.data.mongodb.host=127.0.0.1 --spring.data.mongodb.port=27017
 ```
 
 ### Installing Elasticsearch
