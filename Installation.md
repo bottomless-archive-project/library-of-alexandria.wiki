@@ -46,6 +46,18 @@ java -jar loa-queue-application-{release-number}.jar ...
 
 In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the [Queue Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#queue-application).
 
+### Running the Generator Application
+
+You can download the Generator Application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
+
+After the download is complete run the application via the following command:
+
+```
+java -jar loa-generator-application-{release-number}.jar ...
+```
+
+In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the [Generator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#generator-application).
+
 ### Running the Downloader Application
 
 You can download the downloader application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
