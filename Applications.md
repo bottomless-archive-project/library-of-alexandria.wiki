@@ -45,14 +45,27 @@ This application's goal is to provide an abstraction layer between the downloade
 | **spring.artemis.port** | Which port should the queue listen on. |
 | **spring.artemis.host** | Which host should the queue accept connections from. If set to `*` then it will accept from everywhere. *(Default value: localhost)* |
 
-### Downloader Application
+### Generator Application
 
-This application is responsible for downloading the document files.
+This application's goal is to fill the Queue Application with downloadable document locations (links).
 
 #### Parameters
 
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
+| **spring.artemis.port** | The port of the queue where the application should connect and the document locations should be sent. *(Default value: 61616)* |
+| **spring.artemis.host** | The host of the queue where the application should connect and the document locations should be sent. *(Default value: localhost)* |
+
+### Downloader Application
+
+This application is responsible for reading out the document locations from the Queue Application and downloading it's contents.
+
+#### Parameters
+
+| Parameter                                | Description   |
+| ---------------------------------------- |:------------- |
+| **spring.artemis.port** | The port of the queue where the application should connect and the document locations should be sent. *(Default value: 61616)* |
+| **spring.artemis.host** | The host of the queue where the application should connect and the document locations should be sent. *(Default value: localhost)* |
 | **loa.downloader.version-number**        | This version number will be saved to the database for every document that has been crawled. Later on, if it will be necessary to run cleanup or fixing database tasks that are specific to a given version will be checked by the value of this version number. This way it will be easier to fix bugs or database inconsistencies introduced by a specific crawler version. Please do not change this otherwise the official migration/fixer utilities are not going to be usable. |
 | **loa.downloader.executor.thread-count** | How many downloads should run simultaneously. Usually, this number should be set according to your network or storage device (HDD/SSD) speed. If you want to tune the collecting speed of documents then increase this as long as one of them is fully saturated. Be careful however, if you have a subpar router or networking infrastructure then many simultaneous requests could cause timeouts, overheating on routers and thus making the tuning of this parameter counter-intuitive. *(Default value: 250)* |
 | **loa.downloader.executor.queue-length** | How many locations do we want to pre-calculate. This queue are fed by the source subsystem with URL locations to crawl and is being consumed by the downloader subsystem. If you set this parameter too high it could cause out of memory errors while if it is set to too low then most of the download threads could idle. The suggested value is between 1000 - 50000 depending on the available memory. *(Default value: 1000)* |
