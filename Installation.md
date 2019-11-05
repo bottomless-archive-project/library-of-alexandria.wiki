@@ -153,3 +153,15 @@ For example:
 ```
 java -jar loa-downloader-application-1.0.0-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root --loa.indexer.database.host=127.0.0.1 --loa.indexer.database.port=9200
 ```
+
+### Running the Web Application
+
+You can download the Web Application files at our [release](https://github.com/bottomless-archive-project/library-of-alexandria/releases) page. Please take care to choose a non "pre-release" version!
+
+After the download is complete run the application via the following command:
+
+```
+java -jar loa-web-application-{release-number}.jar ...
+```
+
+In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the [Web Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#web-application).
