@@ -36,6 +36,13 @@ Responsible for storing documents on the filesystem and making them available vi
 
 This application's goal is to provide an abstraction layer between the downloaders and the generators.
 
+#### Parameters
+
+| Parameter                                | Description   |
+| ---------------------------------------- |:------------- |
+| **spring.artemis.embedded.persistent** | Should the queue persist its contents to the filesystem. If it's set to true and the parameter `spring.artemis.embedded.data-directory` is configured, then the contents of the queue will be persisted between runs.  *(Default value: true)* |
+| **spring.artemis.embedded.data-directory** | Where should the queue persist its contents between runs. |
+
 ### Downloader Application
 
 This application is responsible for downloading the document files.
