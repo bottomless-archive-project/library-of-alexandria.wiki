@@ -32,6 +32,10 @@ Responsible for storing documents on the filesystem and making them available vi
 | **spring.data.mongodb.password**                | The password to access the database named `loa` on the MongoDB database server. |
 | **loa.compression.algorithm**            | This property describes what compression algorithm should be used while saving documents to the vault. The available values are `lzma`, `gzip`, `none`. [LZMA](https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Markov_chain_algorithm) have the best compression ratios while being quite CPU resource-intensive, [GZIP](https://en.wikipedia.org/wiki/Gzip) is better than no compression but a little bit worse than LZMA while having minimal CPU footprint while `none` is saving the documents without compression. *(Default value: none)* |
 
+### Queue Application
+
+This application's goal is to provide an abstraction layer between the downloaders and the generators.
+
 ### Downloader Application
 
 This application is responsible for downloading the document files.
