@@ -5,4 +5,4 @@ List of the required software to start archiving:
 - [MongoDB 4.2](https://www.mongodb.com/download-center/community)
 
 List of the required software to be able to search the archived documents:
-- [Elasticsearch 7.4.0](https://www.elastic.co/downloads/past-releases/elasticsearch-7-4-0)
+- [Elasticsearch 7.5.0](https://www.elastic.co/downloads/past-releases/elasticsearch-7-5-0)
