@@ -19,14 +19,14 @@ Collecting is less memory-intensive than indexing the documents but doesn't prov
 
 #### Collecting medium amounts (25 - 100 million)
 
-* **CPU**: AMD 5 Ryzen 3950X or similar
+* **CPU**: AMD Ryzen 3950X or similar
 * **Memory**: 32 GB DDR4
 * **Disc space**: ~25 - 100 TB
 * **Network**: 500 Mbps
 
 #### Collecting massive amounts (100 - 500+ million)
 
-* **CPU**: AMD 5 Ryzen 3950X or similar
+* **CPU**: AMD Ryzen 3950X or similar
 * **Memory**: 32 GB DDR4
 * **Disc space**: ~100 - 500 TB
 * **Network**: 500 - 1000 Mbps
@@ -41,14 +41,18 @@ You can do the indexing on any machine that has sufficient memory requirements, 
 
 #### Indexing small amounts (1 - 25 million)
 
-* **CPU**: [Intel Core i5-7700](https://ark.intel.com/content/www/us/en/ark/products/97128/intel-core-i7-7700-processor-8m-cache-up-to-4-20-ghz.html) or similar
+* **CPU**: [AMD 5 Ryzen 3600](http://www.cpu-world.com/CPUs/Zen/AMD-Ryzen%205%203600.html) or similar
 * **Memory**: 64 GB
 * **Disc space**: 256-512 GB (SSD preferred)
 
 #### Indexing medium amounts (25 - 100 million)
 
-WIP...
+* **CPU**: AMD Ryzen 3950 or similar
+* **Memory**: 256 GB
+* **Disc space**: 1 TB (SSD preferred)
 
 #### Indexing massive amounts (100 - 500+ million)
 
-WIP...
+* **CPU**: AMD Ryzen 3970X or similar
+* **Memory**: 512 GB
+* **Disc space**: 4 TB (SSD preferred)
