@@ -10,9 +10,9 @@ Collecting is less memory-intensive than indexing the documents but doesn't prov
 
 #### Collecting small amounts (1 - 25 million)
 
-* **CPU**: [Intel Pentium G4400](https://ark.intel.com/content/www/us/en/ark/products/88179/intel-pentium-processor-g4400-3m-cache-3-30-ghz.html) or similar
-* **Memory**: 8-24 GB DDR3/DDR4
-* **Disc space**: ~20-30 TB
+* **CPU**: [AMD 5 Ryzen 3600](http://www.cpu-world.com/CPUs/Zen/AMD-Ryzen%205%203600.html) or similar
+* **Memory**: 16 GB DDR3/DDR4
+* **Disc space**: ~1 - 25 TB
 
 #### Collecting medium amounts (25 - 100 million)
 
