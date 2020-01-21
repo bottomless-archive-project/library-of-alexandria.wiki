@@ -1,4 +1,4 @@
-<p align="justify">Special emphasis was placed on to keep the prerequisites of the project to the minimum. This is because one of the main goals of the project is to make it easy to start archiving even with limited technical knowledge and resources.</p>
+Special emphasis was placed on to keep the prerequisites of the project to the minimum. This is because one of the main goals of the project is to make it easy to start archiving even with limited technical knowledge and resources.
 
 List of the required software to start archiving:
 - [Java 13](https://www.oracle.com/technetwork/java/javase/downloads/index.html)
