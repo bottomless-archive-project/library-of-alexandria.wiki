@@ -10,7 +10,6 @@ This application's goal is to provide basic database administrator tasks (initia
 | **spring.data.mongodb.port**             | The port open for the MongoDB database server. *(Default value: 27017)* |
 | **spring.data.mongodb.username**         | The username to access the database named `loa` on the MongoDB database server. |
 | **spring.data.mongodb.password**         | The password to access the database named `loa` on the MongoDB database server. |
-
-| **loa.indexer.database.host**            | The host of the indexer application. |
-| **loa.indexer.database.port**            | The port of the indexer application. |
+| **loa.indexer.database.host**            | The host of the Elasticsearch database. |
+| **loa.indexer.database.port**            | The port of the Elasticsearch database. |
 
