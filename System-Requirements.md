@@ -1,4 +1,4 @@
-It's important to mention the hardware requirements of collecting and handling documents. If you only want to gather a few million documents then that could be done on a home PC. However, if you want to collect & store a massive amount then purpose-built hardware is necessary. This hardware is not necessarily expensive. Also if you want to collect 24/7 then having a machine that doesn't consume a lot of wattages is recommended where electricity prices are high.
+It's important to mention the hardware requirements of collecting and handling documents. If you only want to gather a few million documents then that could be done on a home PC. However, if you want to collect & store a massive amount, then purpose-built hardware is necessary. This hardware is not necessarily expensive. Also if you want to collect 24/7 then having a machine that doesn't consume a lot of wattages is recommended where electricity prices are high.
 
 Collecting and indexing have quite different requirements as well so we split the hardware requirements section into two separate chapters.
 
@@ -6,9 +6,7 @@ The requirements mentioned here could be built from used/commodity hardware if n
 
 ### Collecting
 
-Collecting is less resource-intensive (other than HDD of course) and cheaper than indexing the documents but doesn't provide any search capability.
-
-Memory requirements for collecting vary on your failure rate. If you have lots of URLs that fail to download then storing those failures in the database will require quite a lot of RAM. However, if you have a small failure rate then storing even 5-10 millions of rows could be done with just 2-6 GB RAM.
+Collecting is less memory-intensive than indexing the documents but doesn't provide any search capability. The CPU requirements are quite high however because the documents are verified and validated to avoid corrupt documents littering the archive.
 
 #### Collecting small amounts (1 - 25 million)
 
