@@ -13,7 +13,7 @@
     7. [Initializing the Elasticsearch index](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#initializing-the-elasticsearch-index)
     8. [Running the indexer application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Installation#running-the-indexer-application)
 5. [Applications](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications)
-    1. [Administrator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#administrator-application)
+    1. [Administrator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Administrator-Application)
     2. [Vault Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#vault-application)
     3. [Queue Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#queue-application)
     4. [Generator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#generator-application)
