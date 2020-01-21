@@ -4,15 +4,18 @@ Collecting and indexing have quite different requirements as well so we split th
 
 The requirements mentioned here could be built from used/commodity hardware if necessary.
 
-### Collecting
+## Collecting
 
 Collecting is less memory-intensive than indexing the documents but doesn't provide any search capability. The CPU requirements are quite high however because the documents are verified and validated to avoid corrupt documents littering the archive.
+
+### Recommended hardware
 
 #### Collecting small amounts (1 - 25 million)
 
 * **CPU**: [AMD 5 Ryzen 3600](http://www.cpu-world.com/CPUs/Zen/AMD-Ryzen%205%203600.html) or similar
 * **Memory**: 16 GB DDR3/DDR4
 * **Disc space**: ~1 - 25 TB
+* **Network**: 100 Mbps
 
 #### Collecting medium amounts (25 - 100 million)
 
@@ -22,7 +25,9 @@ WIP...
 
 WIP...
 
-### Indexing
+## Indexing
+
+### Recommended hardware
 
 Indexing is much more CPU and memory intensive than collecting but requires a lot less disk space. Indexing should either be run on a different machine than collecting or the memory and disc requirements should be added together.
 
