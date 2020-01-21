@@ -43,7 +43,7 @@ In the place of the ... you should write the various parameters. For the availab
 For example:
 
 ```
-java -jar loa-vault-application-1.0.0-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.data.mongodb.host=127.0.0.1 --spring.data.mongodb.port=27017
+java -jar loa-vault-application-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.data.mongodb.host=127.0.0.1 --spring.data.mongodb.port=27017
 ```
 
 ### Running the Generator Application
@@ -73,7 +73,7 @@ In the place of the ... you should write the various parameters. For the availab
 For example:
 
 ```
-java -jar loa-downloader-application-1.0.0-{release-number}.jar --loa.source.name=test --loa.source.file.location=C:\loa\source.txt --loa.stage.location=C:\loa\stage\ --spring.data.mongodb.host=127.0.0.1 --spring.data.mongodb.port=27017
+java -jar loa-downloader-application-{release-number}.jar --loa.source.name=test --loa.source.file.location=C:\loa\source.txt --loa.stage.location=C:\loa\stage\ --spring.data.mongodb.host=127.0.0.1 --spring.data.mongodb.port=27017
 ```
 
 ### Installing Elasticsearch
@@ -151,7 +151,7 @@ In the place of the ... you should write the various parameters. For the availab
 For example:
 
 ```
-java -jar loa-downloader-application-1.0.0-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root --loa.indexer.database.host=127.0.0.1 --loa.indexer.database.port=9200
+java -jar loa-downloader-application-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root --loa.indexer.database.host=127.0.0.1 --loa.indexer.database.port=9200
 ```
 
 ### Running the Web Application
