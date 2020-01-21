@@ -143,7 +143,7 @@ You can download the indexer application files at our [release](https://github.c
 After the download is complete run the application via the following command:
 
 ```
-java -jar loa-downloader-indexer-{release-number}.jar ...
+java -jar loa-indexer-application-{release-number}.jar ...
 ```
 
 In the place of the ... you should write the various parameters. For the available parameters check the parameter list under the [Indexer Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#indexer-application).
@@ -151,7 +151,7 @@ In the place of the ... you should write the various parameters. For the availab
 For example:
 
 ```
-java -jar loa-downloader-application-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root --loa.indexer.database.host=127.0.0.1 --loa.indexer.database.port=9200
+java -jar loa-indexer-application-{release-number}.jar --loa.vault.location.file.path=C:\loa\vault\ --spring.datasource.url=jdbc:mysql://localhost/loa?useSSL=false&useUnicode=yes&characterEncoding=utf8&serverTimezone=UTC --spring.datasource.username=root --spring.datasource.password=root --loa.indexer.database.host=127.0.0.1 --loa.indexer.database.port=9200
 ```
 
 ### Running the Web Application
