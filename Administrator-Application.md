@@ -1,6 +1,6 @@
 ### Administrator Application
 
-This application's goal is to provide basic database administrator tasks (query statistics, initiate the re-crawling of failed tasks etc).
+This application's goal is to provide basic database administrator tasks (initialize the databases, query statistics, initiate the re-crawling of failed tasks etc).
 
 #### Parameters
 
