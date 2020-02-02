@@ -16,9 +16,13 @@ Responsible for storing documents and making them available via web endpoints.
 | **spring.data.mongodb.username**         | The username to access the database named `loa` on the MongoDB database server. |
 | **spring.data.mongodb.password**         | The password to access the database named `loa` on the MongoDB database server. |
 
+### Queue
+| Parameter                                | Description   |
+| ---------------------------------------- |:------------- |
+
 ### Other
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
-| server.port                              | The port where the vault should publish it's web endpoints. |
+| **server.port**                          | The port where the vault should publish it's web endpoints. |
 | **loa.compression.algorithm**            | This property describes what compression algorithm should be used while saving documents to the vault. The available values are `lzma`, `gzip`, `none`. [LZMA](https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv%E2%80%93Markov_chain_algorithm) have the best compression ratios while being quite CPU resource-intensive, [GZIP](https://en.wikipedia.org/wiki/Gzip) is better than no compression but a little bit worse than LZMA while having minimal CPU footprint while `none` is saving the documents without compression. *(Default value: none)* |
 | **loa.checksum.type**                    | The type of the hashing algorithm used to create the document's checksum. At the moment only `SHA-256` is available for this purpose. *(Default value: sha-256)* |
