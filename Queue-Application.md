@@ -1,5 +1,9 @@
 This application's goal is to provide an abstraction layer between the applications.
 
+## Workflow
+
+The Queue Application is a simple glue between the Vault Application, Downloader Application, and Generator Application. It exists to make these applications tightly coupled and scalable.
+
 ## Parameters
 
 | Parameter                                | Description   |
