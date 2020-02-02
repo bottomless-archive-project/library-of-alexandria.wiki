@@ -1,8 +1,6 @@
-### Administrator Application
-
 This application's goal is to provide basic database administrator tasks (initialize the databases, query statistics, initiate the re-crawling of failed tasks etc).
 
-#### Parameters
+## Parameters
 
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
@@ -13,3 +11,6 @@ This application's goal is to provide basic database administrator tasks (initia
 | **loa.indexer.database.host**            | The host of the Elasticsearch database. |
 | **loa.indexer.database.port**            | The port of the Elasticsearch database. |
 
+## Tasks
+
+WIP...
