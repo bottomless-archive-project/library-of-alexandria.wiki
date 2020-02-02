@@ -30,6 +30,11 @@ If the application is not a duplicate then the staging file's contents will be m
 | **loa.queue.host**                       | The ip address of the Queue Application. |
 | **loa.queue.port**                       | The port where the Queue Application is listening for new connections.  *(Default value: 61616)* |
 
+### Stage
+| Parameter                                | Description   |
+| ---------------------------------------- |:------------- |
+| **loa.stage.location**                   | The location where the document files are first moved. After the checksum calculation and duplicate detection, they are moved to the vault. |
+
 ### Other
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
