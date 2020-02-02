@@ -19,6 +19,8 @@ Responsible for storing documents and making them available via web endpoints.
 ### Queue
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
+| **loa.queue.host**                       | The ip address of the Queue Application. |
+| **loa.queue.port**                       | The port where the Queue Application is listening for new connections.  *(Default value: 61616)* |
 
 ### Other
 | Parameter                                | Description   |
