@@ -9,8 +9,8 @@ This application's goal is to fill the Queue Application with downloadable docum
 ### Queue
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
-| **loa.queue.port** | The port of the queue where the application should connect and the document locations should be sent. *(Default value: 61616)* |
 | **loa.queue.host** | The host of the queue where the application should connect and the document locations should be sent. *(Default value: localhost)* |
+| **loa.queue.port** | The port of the queue where the application should connect and the document locations should be sent. *(Default value: 61616)* |
 
 ### Source
 | Parameter                                | Description   |
