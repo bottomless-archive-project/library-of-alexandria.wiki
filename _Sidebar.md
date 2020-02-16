@@ -16,7 +16,7 @@
     1. [Administrator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Administrator-Application)
     2. [Vault Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Vault-Application)
     3. [Queue Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Queue-Application)
-    4. [Generator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#generator-application)
+    4. [Generator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Generator-Application)
     5. [Downloader Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#downloader-application)
     6. [Indexer Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#indexer-application)
     7. [Web Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Applications#web-application)
