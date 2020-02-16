@@ -13,8 +13,8 @@ This application's goal is to fill the Queue Application with downloadable docum
 
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
-| **spring.artemis.port** | The port of the queue where the application should connect and the document locations should be sent. *(Default value: 61616)* |
-| **spring.artemis.host** | The host of the queue where the application should connect and the document locations should be sent. *(Default value: localhost)* |
+| **loa.queue.port** | The port of the queue where the application should connect and the document locations should be sent. *(Default value: 61616)* |
+| **loa.queue.host** | The host of the queue where the application should connect and the document locations should be sent. *(Default value: localhost)* |
 | **loa.source.name**                      | The name of the source location. This name will be saved to the database for every crawled document. It could be helpful for statistics collection or in identifying bugs and errors with specific sources. *(Default value: unknown)* |
 | **loa.source.type**                      | Describes the type of the source. Could be either `file` or `commoncrawl`. If the value is file then the location data will be loaded from a local file. If it is commoncrawl then the parser will start loading and parsing urls from the [Common Crawl](http://commoncrawl.org/) corpus. *(Default value: file)* |
 | **loa.source.commoncrawl.crawl-id**      | Used only when `loa.source.type` is set to `commoncrawl`. The id of the Common Crawl crawling sentence. For example the [2019 January](http://commoncrawl.org/2019/01/january-2019-crawl-archive-now-available/)'s id is CC-MAIN-2019-04. You can acquire the crawl id for each month's corpus [here](http://commoncrawl.org/the-data/get-started/). |
@@ -30,9 +30,9 @@ This application is responsible for reading out the document locations from the 
 
 | Parameter                                | Description   |
 | ---------------------------------------- |:------------- |
-| **spring.artemis.port** | The port of the queue where the application should connect and the document locations should be sent. *(Default value: 61616)* |
-| **spring.artemis.host** | The host of the queue where the application should connect and the document locations should be sent. *(Default value: localhost)* |
-| **loa.downloader.executor.thread-count** | How many downloads should run simultaneously. Usually, this number should be set according to your network or storage device (HDD/SSD) speed. If you want to tune the collecting speed of documents then increase this as long as one of them is fully saturated. Be careful however, if you have a subpar router or networking infrastructure then many simultaneous requests could cause timeouts, overheating on routers and thus making the tuning of this parameter counter-intuitive. *(Default value: 250)* |
+| **loa.queue.port** | The port of the queue where the application should connect and the document locations should be sent. *(Default value: 61616)* |
+| **loa.queue.host** | The host of the queue where the application should connect and the document locations should be sent. *(Default value: localhost)* |
+| **loa.downloader.executor.thread-count** | How many downloads should run simultaneously. Usually, this number should be set according to your network or storage device (HDD/SSD) speed. If you want to tune the collecting speed of documents then increase this as long as one of them is fully saturated. However Be careful, if you have a subpar router or networking infrastructure then many simultaneous requests could cause timeouts, overheating on routers and thus making the tuning of this parameter counter-intuitive. *(Default value: 250)* |
 | **loa.downloader.executor.queue-length** | How many locations do we want to pre-calculate. This queue are fed by the source subsystem with URL locations to crawl and is being consumed by the downloader subsystem. If you set this parameter too high it could cause out of memory errors while if it is set to too low then most of the download threads could idle. The suggested value is between 1000 - 50000 depending on the available memory. *(Default value: 1000)* |
 | **loa.stage.location**                   | The location where the document files are first downloaded. After some validation and occasionally modification (compression etc) it is moved to the vault. |
 | **loa.database.host**             | The host location of the MongoDB database server. *(Default value: localhost)* |
