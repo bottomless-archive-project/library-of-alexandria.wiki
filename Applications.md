@@ -4,10 +4,11 @@ The Library of Alexandria project consists of more than one (usually) scalable a
 - [Administrator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Administrator-Application)
 - [Vault Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Vault-Application)
 - [Queue Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Queue-Application)
+- [Generator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Generator-Application)
 
 ### Downloader Application
 
-This application is responsible for reading out the document locations from the Queue Application and downloading it's contents.
+This application is responsible for reading out the document locations from the Queue Application and downloading its contents.
 
 #### Parameters
 
