@@ -11,4 +11,6 @@ This application's goal is to provide basic database administrator tasks (initia
 
 ## Tasks
 
-WIP...
+### initialize-indexer
+
+This task will initialize the indexes in the Elasticsearch database. Elasticsearch should run while this command is running.
