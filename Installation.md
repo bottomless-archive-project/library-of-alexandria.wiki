@@ -80,9 +80,9 @@ java -jar loa-downloader-application-{release-number}.jar --loa.source.name=test
 
 Elasticsearch is only necessary for indexing! If you only want to collect the PDF documents then it's unnecessary for you!
 
-You can download Elasticsearch 7.4.0 [here](https://www.elastic.co/downloads/past-releases/elasticsearch-7-4-0).
+You can download Elasticsearch 7.5.0 [here](https://www.elastic.co/downloads/past-releases/elasticsearch-7-5-0).
 
-After the download complete unzip it. Open a command-line client in the elasticsearch folder and run the following command:
+After the download complete unzip it. Open a command-line client in the folder where you unzipped it and run the following command:
 
 ```
 .\bin\elasticsearch-plugin install ingest-attachment
