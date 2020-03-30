@@ -5,6 +5,7 @@ The Library of Alexandria project consists of more than one (usually) scalable a
 - [Vault Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Vault-Application)
 - [Queue Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Queue-Application)
 - [Generator Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Generator-Application)
+- [Downloader Application](https://github.com/bottomless-archive-project/library-of-alexandria/wiki/Downloader-Application)
 
 ### Downloader Application
 
